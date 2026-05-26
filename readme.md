@@ -62,10 +62,3 @@ The Smart Library Management System is a console-based application built using *
 - username
 - password
 
----
-
-## ⚙️ Setup Instructions
-
-### 1. Clone Repository
-```bash
-git clone https://github.com/AkashMeha02/Smart-Library-Management-System---Java-MySQL.git
